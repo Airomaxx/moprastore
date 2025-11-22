@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mopra Store – Official Website</title>
+    <meta name="description" content="Mopra Store is an online shop offering products with secure payment links.">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #fafafa;
+            color: #222;
+        }
+        header {
+            background: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 26px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .product {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .product h2 {
+            margin: 0;
+        }
+        .buy-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 20px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+        .buy-btn:hover {
+            background: #444;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background: #eee;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Mopra Store
+</header>
+
+<div class="container">
+    <h1>Welcome to Mopra Store</h1>
+    <p>Your official online store. Secure payments. Worldwide access.</p>
+
+    <!-- Product 1 -->
+    <div class="product">
+        <h2>Product Name</h2>
+        <p>Short description about your product.</p>
+        <a href="YOUR_PAYMENT_LINK" class="buy-btn">Buy Now</a>
+    </div>
+
+    <!-- Add more products by copying the block above -->
+
+</div>
+
+<footer>
+    © 2025 Mopra Store – All rights reserved.
+</footer>
+
+</body>
+</html>
